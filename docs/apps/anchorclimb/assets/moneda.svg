@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title">
+  <title id="title">Moneda dorada con una montaña grabada</title>
+  <defs><linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0aa"/><stop offset=".5" stop-color="#f4be4f"/><stop offset="1" stop-color="#c28022"/></linearGradient><linearGradient id="face" x2="1" y2="1"><stop stop-color="#e5a638"/><stop offset=".5" stop-color="#ffd86e"/><stop offset="1" stop-color="#eab03e"/></linearGradient></defs>
+  <circle cx="100" cy="106" r="88" fill="#311a0b" opacity=".4"/><circle cx="100" cy="103" r="86" fill="#865019"/><circle cx="100" cy="100" r="85" fill="url(#rim)"/><circle cx="100" cy="100" r="66" fill="#ad6a1c"/><circle cx="100" cy="101" r="60" fill="url(#face)"/><path d="M57 130 96 66l21 33 9-13 18 44Z" transform="translate(0 5)" fill="#ffeaa0"/><path d="M57 130 96 66l21 33 9-13 18 44Z" fill="#9b5b18"/><path d="m96 79-12 20 12-5 10 4Z" fill="#ffdc78"/><path d="M29 81a73 73 0 0 1 108-46" fill="none" stroke="#fff5bc" stroke-width="7" stroke-linecap="round"/>
+</svg>
